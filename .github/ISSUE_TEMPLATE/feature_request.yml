@@ -1,0 +1,17 @@
+name: Feature request
+description: Propose an improvement to Quitus.
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem should this solve?
+      description: Use fictional examples and do not include sensitive user data.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Proposed behavior and acceptance criteria
+    validations:
+      required: true

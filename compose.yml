@@ -1,0 +1,22 @@
+# Local fictional demo only. Never mount production data here.
+services:
+  demo:
+    build: .
+    environment:
+      DEMO_MODE: "1"
+      PAYOUT_MODE: simulation
+      APP_ORIGIN: http://127.0.0.1:3000
+      DATA_DIR: /data
+    ports:
+      - "127.0.0.1:3000:3000"
+    read_only: true
+    tmpfs:
+      - /data:uid=1000,gid=1000,mode=0700,size=128m
+      - /tmp:mode=1777,size=128m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 512m
+    cpus: 1.0
+    pids_limit: 64

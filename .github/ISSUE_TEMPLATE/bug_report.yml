@@ -1,0 +1,24 @@
+name: Bug report
+description: Report reproducible behavior using fictional data.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: Do not include receipts, personal information, credentials, or live links. Report vulnerabilities privately per SECURITY.md.
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Describe the steps with synthetic data only.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS and Node.js version
